@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Krupa 🌹</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400&display=swap');
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#fad0c4);
+    overflow:hidden;
+    color:#fff;
+}
+
+.page{
+    position:absolute;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    pointer-events:none;
+    transition:1s ease;
+}
+
+.page.active{
+    opacity:1;
+    pointer-events:auto;
+}
+
+.box{
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:35px;
+    max-width:800px;
+    text-align:center;
+    box-shadow:0 25px 50px rgba(0,0,0,0.4);
+}
+
+h1{
+    font-family:'Pacifico',cursive;
+    font-size:3em;
+}
+
+p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+button{
+    padding:14px 35px;
+    border:none;
+    border-radius:50px;
+    margin:12px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    background:#fff;
+    color:#ff3f6c;
+    transition:.3s;
+}
+button:hover{transform:scale(1.1);}
+
+.emoji{
+    font-size:50px;
+    animation:bounce 1.4s infinite;
+}
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 1 -->
+<div class="page active" id="p1">
+<div class="box">
+<div class="emoji">🌹</div>
+<h1>Oops… Late ho gaya 😬</h1>
+<p>
+Krupa…  
+haan maanta hoon,  
+Rose Day nikal gaya 😭  
+<br><br>
+Par meri feelings calendar follow nahi karti 💖
+</p>
+<button onclick="go(1)">Sunogi? 😄</button>
+</div>
+</div>
+
+<!-- 2 -->
+<div class="page" id="p2">
+<div class="box">
+<p>
+Sach bolun?  
+Main socha simple wish karunga…  
+<br><br>
+Phir yaad aaya —  
+meri girlfriend simple deserve hi nahi karti 😏
+</p>
+<button onclick="go(2)">Hmm interesting 🤔</button>
+</div>
+</div>
+
+<!-- 3 -->
+<div class="page" id="p3">
+<div class="box">
+<p>
+Isliye ye late Rose Day  
+sirf wish nahi…  
+<br><br>
+⚠️ **Special Krupa Experience™** hai  
+<br>
+No refund, no escape 😌
+</p>
+<button onclick="go(3)">Start karo 😎</button>
+</div>
+</div>
+
+<!-- 4 FUN -->
+<div class="page" id="p4">
+<div class="box">
+<p>
+Question no.1 😜  
+<br><br>
+Tum jab gussa hoti ho to zyada cute hoti ho ya bohot zyada cute? 💕
+</p>
+<button onclick="ans()">Zyada cute 😳</button>
+<button onclick="ans()">BOHOT zyada cute 😍</button>
+</div>
+</div>
+
+<!-- 5 -->
+<div class="page" id="p5">
+<div class="box">
+<p>
+Correct answer dono hi the 😄  
+<br><br>
+Waise bhi Krupa ke case me  
+galat answer hota hi nahi 💖
+</p>
+<button onclick="go(5)">Aage kya? 😏</button>
+</div>
+</div>
+
+<!-- 6 ROMANTIC -->
+<div class="page" id="p6">
+<div class="box">
+<p>
+Mazak side me…  
+<br><br>
+Tum meri girlfriend ho  
+aur mujhe pata hai main perfect nahi hoon  
+<br><br>
+par tumhe special feel karwana  
+meri favourite responsibility hai ❤️
+</p>
+<button onclick="go(6)">Awww 🙈</button>
+</div>
+</div>
+
+<!-- 7 -->
+<div class="page" id="p7">
+<div class="box">
+<p>
+Late rose sirf flower nahi hai 🌹  
+<br><br>
+Isme hai:  
+✔ care  
+✔ pyaar  
+✔ thoda sa pagalpan  
+✔ aur BOHOT saara tumhare liye
+</p>
+<button onclick="go(7)">Last part? 😍</button>
+</div>
+</div>
+
+<!-- 8 PROPOSE STYLE -->
+<div class="page" id="p8">
+<div class="box">
+<h1>Krupa 💖</h1>
+<p>
+Will you accept this  
+late but extra-special  
+Rose Day…  
+<br><br>
+as my girlfriend  
+again & again & again? 😌🌹
+</p>
+<button onclick="yes()">Obviously YES 😘</button>
+</div>
+</div>
+
+<!-- FINAL -->
+<div class="page" id="final">
+<div class="box">
+<div class="emoji">❤️</div>
+<p>
+Best decision ever 😎  
+<br><br>
+Happy (Late) Rose Day Krupa 🌹  
+<br>
+Tum meri ho  
+aur meri hi rahogi 💖
+</p>
+</div>
+</div>
+
+<script>
+function go(n){
+document.getElementById("p"+n).classList.remove("active");
+document.getElementById("p"+(n+1)).classList.add("active");
+}
+function ans(){
+go(4);
+}
+function yes(){
+document.getElementById("p8").classList.remove("active");
+document.getElementById("final").classList.add("active");
+}
+</script>
+
+</body>
+</html>
